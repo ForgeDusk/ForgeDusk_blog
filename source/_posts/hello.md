@@ -3,7 +3,7 @@ title: "第一封信，写给偶然路过的你"
 date: 2026-01-02 18:35:00
 categories: 随笔
 tags: [日常, 博客]
-cover: /art/letter.svg
+
 description: "如果你是从一个链接点进来的，那我们就算是收到了彼此的第一封信。"
 ---
 
