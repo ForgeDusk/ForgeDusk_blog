@@ -3,7 +3,7 @@ title: "一道错题，怎么记才有用？"
 date: 2026-01-01 16:40:00
 categories: 学习笔记
 tags: [学习, 笔记]
-cover: /art/notebook.svg
+
 description: "再翻开笔记时，最想看的是当时为什么会想错。用一道小题试试三个问题。"
 ---
 
