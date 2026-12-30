@@ -23,3 +23,126 @@ body {font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;}
 #page-header.full_page {background-position:50% 70%}
 #page-header.full_page #site-info {top:42%}
 @media(max-width:768px){#page-header.full_page{background-position:65% 68%}#page-header.full_page #site-info {top:40%}}
+/* 枕草子 · 固定背景与年度随笔。把这一整段加到 journal.css 末尾。 */
+html[data-theme] body { background: transparent !important; }
+#web_bg {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  z-index: -1; background-position: 50% 50%; background-size: cover;
+  background-repeat: no-repeat; animation: none !important;
+}
+#body-wrap #page-header, #body-wrap #footer { background: transparent !important; }
+#body-wrap #page-header::before {
+  background: linear-gradient(180deg, #27152c75 0%, transparent 23%),
+              linear-gradient(90deg, #29192969, transparent 50%) !important;
+  pointer-events: none;
+}
+#body-wrap #page-header::before { mask-image: linear-gradient(black 72%,transparent); }
+#article-container:has(.year-opening) > p.year-opening { text-wrap: balance; text-align: left; }
+#body-wrap #page-header.full_page { height: 100vh; height: 100svh; }
+#body-wrap #page-header.full_page #site-info,
+#body-wrap #page-header #page-site-info {
+  left: 8%; top: 47%; width: auto; padding: 0; transform: translateY(-50%);
+}
+#body-wrap #page-header #site-title,
+#body-wrap #page-header #site-subtitle {
+  text-align: left; text-indent: 0; color: #fffaf1;
+  text-shadow: 0 2px 14px #39253d91;
+}
+#body-wrap #page-header.full_page #site-title {
+  font: 700 clamp(44px,5.1vw,82px)/1.35 "STZhongsong","Songti SC",SimSun,serif;
+  letter-spacing: .16em;
+}
+#body-wrap #page-header #site-subtitle { font-size: clamp(14px,1.18vw,19px); letter-spacing: .08em; }
+#body-wrap #page-header.post-bg, #body-wrap #page-header.not-home-page {
+  height: clamp(330px,46svh,570px);
+}
+#body-wrap #page-header #post-info {
+  left: max(6vw, (100vw - 1100px) / 2); bottom: 23%; width: 85%;
+}
+#body-wrap #page-header #post-info > * { margin: 0; padding: 0; }
+#body-wrap #page-header #post-info .post-title {
+  font: 700 clamp(31px,3.7vw,60px)/1.5 "STZhongsong","Songti SC",SimSun,serif;
+  letter-spacing: .055em; text-shadow: 0 2px 14px #3c213e95;
+}
+#body-wrap #page-header #post-meta { color: white; text-shadow: 0 1px 5px #33122b; }
+#body-wrap #footer:before { background: linear-gradient(transparent,#241329a6) !important; }
+#page-header #scroll-down { bottom: 18px; }
+#page-header #scroll-down i { text-shadow: 0 2px 6px #241329; }
+html[data-theme=light] {
+  --card-bg: rgba(255,251,247,.85); --paper: rgba(255,253,249,.945);
+  --text-ink: #372e39; --cinnabar: #9e4736; --wash: #a8463010;
+}
+html[data-theme=dark] {
+  --card-bg: rgba(34,29,42,.88); --paper: rgba(30,26,36,.95);
+  --text-ink: #f0e5dd; --cinnabar: #ffb09a; --wash: #f3968410;
+}
+#recent-posts .recent-post-item, #aside-content .card-widget, #content-inner > :first-child:not(#recent-posts) {
+  backdrop-filter: blur(9px); -webkit-backdrop-filter: blur(9px);
+}
+#content-inner > #post { background: var(--paper); }
+#aside-content #card-toc .toc-link { line-height: 1.55; }
+#aside-content #card-toc .toc-link.active { background: var(--cinnabar) !important; color: var(--paper) !important; }
+
+/* 以下只给带有 year-opening 开篇标记的文章排版。 */
+#article-container:has(.year-opening) {
+  font: 18px/2.03 "Songti SC","STSong","Noto Serif CJK SC",SimSun,serif;
+  letter-spacing: .028em; color: var(--text-ink);
+  counter-reset: month part;
+}
+#article-container:has(.year-opening) > p { margin: 0 0 1.08em; text-align: justify; }
+#article-container:has(.year-opening) :is(h2,h3) {
+  font-family: "STZhongsong","Songti SC",SimSun,serif;
+  font-weight: 700; color: var(--text-ink); letter-spacing: .07em;
+  line-height: 1.5; padding: 0; scroll-margin-top: 84px;
+}
+#article-container:has(.year-opening) .headerlink::before { display: none; }
+#article-container:has(.year-opening) h2 { margin: 2.15em 0 .85em; font-size: 1.62em; }
+#article-container:has(.year-opening) h2:first-child { margin-top: 0; }
+#article-container:has(.year-opening) h2:not([id="岁末"])::before {
+  counter-increment: month; content: counter(month, decimal-leading-zero);
+  margin-right: .65em; font: italic .87em Georgia,serif; color: var(--cinnabar);
+}
+#article-container:has(.year-opening) h2[id="岁末"] {
+  border-top: 1px solid var(--cinnabar); padding-top: 1.2em; font-size: 2em;
+}
+#article-container:has(.year-opening) h3 { margin: 2.1em 0 .9em; font-size: 1.34em; }
+#article-container:has(.year-opening) h2 + h3 { margin-top: 1em; }
+#article-container:has(.year-opening) h3::before {
+  counter-increment: part; content: counter(part, upper-roman);
+  font: italic 1em Georgia,serif; margin-right: .7em; color: var(--cinnabar);
+}
+#article-container:has(.year-opening) strong { color: var(--cinnabar); font-weight: 700; }
+#article-container:has(.year-opening) blockquote {
+  background: var(--wash); color: var(--cinnabar); border-left: 3px solid currentColor;
+  margin: 1.7em 0; padding: .65em 1.1em;
+  font: 1.16em/1.85 "Kaiti SC","STKaiti",KaiTi,serif;
+}
+#article-container:has(.year-opening) blockquote p { margin: 0; }
+#article-container p.year-opening, #article-container p.year-ending {
+  color: var(--cinnabar); font: 1.25em/1.85 "Kaiti SC","STKaiti",KaiTi,serif;
+}
+#article-container:has(.year-opening) > p.year-ending { margin-top: 2em; text-align: right; }
+@media (max-width: 800px), (max-aspect-ratio: 6/5) {
+  #web_bg { background-position: 54% center; }
+  #body-wrap #page-header.full_page #site-info, #body-wrap #page-header #page-site-info {
+    top: 77%; left: 0; width: 100%; padding: 0 16px;
+  }
+  #body-wrap #page-header #site-title, #body-wrap #page-header #site-subtitle {
+    text-align: center; text-shadow: 0 2px 10px #2e122a;
+  }
+  #body-wrap #page-header.post-bg, #body-wrap #page-header.not-home-page { height: 68svh; min-height: 335px; }
+  #body-wrap #page-header #post-info { left: 6%; bottom: 6%; width: 88%; }
+  #body-wrap #page-header #page-site-info { top: 85%; }
+  #body-wrap #page-header::before {
+    mask-image: none; background: linear-gradient(#25142d85,transparent 20%,transparent 55%,#231329a6) !important;
+  }
+  #body-wrap #page-header.full_page::before {
+    background: linear-gradient(#25142d85,transparent 20%,transparent 55%,#231329ad) !important;
+  }
+  #article-container:has(.year-opening) { font-size: 16px; line-height: 1.95; }
+}
+@media print {
+  #body-wrap #page-header { height: auto !important; }
+  #body-wrap #page-header #post-info { position: static; }
+  #article-container:has(.year-opening) { font-size: 12pt; }
+}
