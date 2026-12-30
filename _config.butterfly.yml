@@ -14,10 +14,11 @@ nav:
 avatar:
   img: /art/avatar.svg
 favicon: /art/icon.svg
-default_top_img: /art/dusk.svg
-index_img: /art/dusk.svg
-index_top_img_height: 440px
-index_site_info_top: 36%
+default_top_img: /art/picture_blog.png
+index_img: /art/picture_blog.png
+background: /art/picture_blog.png
+index_top_img_height: 100vh
+index_site_info_top: 47%
 subtitle:
   enable: true
   effect: false
@@ -29,8 +30,11 @@ index_post_content:
   method: 2
   length: 100
 cover:
+  index_enable: false
+  aside_enable: false
+  archives_enable: false
   default_cover:
-    - /art/letter.svg
+    - /art/picture_blog.png
 post_meta:
   post:
     date_type: created
