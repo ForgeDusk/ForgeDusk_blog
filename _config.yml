@@ -1,0 +1,21 @@
+# 先改这三行。保留冒号后的空格和英文双引号。
+title: "晚风来信"
+author: "拾光"
+description: "写下学习时的灵光一闪，也记住傍晚的天空。"
+
+language: zh-CN
+timezone: Asia/Shanghai
+# 发布时工作流自动填写 url 和 root，请勿在这里重复添加。
+permalink: posts/:title/
+pretty_urls:
+  trailing_index: false
+date_format: YYYY-MM-DD
+time_format: HH:mm
+updated_option: date
+future: false
+per_page: 8
+theme: butterfly
+external_link:
+  enable: true
+  field: post
+  exclude: []

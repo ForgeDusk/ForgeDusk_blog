@@ -1,0 +1,25 @@
+body {font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;}
+:root {--card-box-shadow:0 5px 24px rgba(36,59,85,.06);--card-hover-box-shadow:0 6px 28px rgba(36,59,85,.12)}
+[data-theme=light] body {background:#f5f6f8}
+#page-header.full_page {height:clamp(360px,47vh,530px);background-position:center center}
+#page-header.full_page:before {background:linear-gradient(#10234440 0%,#19234512 49%,transparent 83%)}
+#page-header.full_page #site-info {top:46%;transform:translateY(-50%);padding:0 20px}
+#page-header #site-title {font:700 clamp(2.15rem,4vw,3.65rem)/1.5 "STSong","SimSun",serif;letter-spacing:.14em;text-indent:.14em;text-shadow:0 2px 12px #1e2e55a6}
+#page-header #site-subtitle {font-size:1.13rem;letter-spacing:.1em;text-shadow:0 1px 6px #19234e;margin-top:10px}
+#page-header.post-bg:before,#page-header.not-home-page:before {background:rgba(15,32,60,.54)}
+#nav .site-name {letter-spacing:.09em}
+#nav .site-icon {border-radius:0;margin-right:8px}
+#nav .menus_items .menus_item {padding:0 0 0 20px}
+#page-header #scroll-down {bottom:8px}
+#recent-posts > .recent-post-item .article-title {font-weight:600}
+#recent-posts .recent-post-info .content {line-height:1.9}
+#article-container {font-size:16px;line-height:2.15}
+#article-container a:not(.headerlink) {text-underline-offset:4px}
+#footer {background:#223c61}
+@media(min-width:901px){.layout {max-width:1160px;padding-top:32px}}
+@media(max-width:768px){#page-header.full_page {height:340px}#page-header #site-subtitle{font-size:1rem;letter-spacing:.05em}#page-header.full_page #site-info{top:48%} #article-container {font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#page-header {background-attachment:scroll!important;background-size:cover;background-position:50% 62%}
+#page-header.full_page {background-position:50% 70%}
+#page-header.full_page #site-info {top:42%}
+@media(max-width:768px){#page-header.full_page{background-position:65% 68%}#page-header.full_page #site-info {top:40%}}

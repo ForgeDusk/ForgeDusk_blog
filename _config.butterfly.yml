@@ -1,0 +1,76 @@
+# 顶部菜单。如要添加站外入口，把下方“我的主页”一行改好并移除开头的 # 和一个空格。
+menu:
+  首页: / || fas fa-house
+  归档: /archives/ || fas fa-box-archive
+  分类: /categories/ || fas fa-folder-open
+  标签: /tags/ || fas fa-tags
+  友链: /links/ || fas fa-link
+  关于: /about/ || fas fa-user
+  # 我的主页: https://github.com/yourname || fab fa-github
+
+nav:
+  logo: /art/icon.svg
+  fixed: true
+avatar:
+  img: /art/avatar.svg
+favicon: /art/icon.svg
+default_top_img: /art/dusk.svg
+index_img: /art/dusk.svg
+index_top_img_height: 440px
+index_site_info_top: 36%
+subtitle:
+  enable: true
+  effect: false
+  sub:
+    - "记下今天想通的事，和路过的风景。"
+
+index_layout: 1
+index_post_content:
+  method: 2
+  length: 100
+cover:
+  default_cover:
+    - /art/letter.svg
+post_meta:
+  post:
+    date_type: created
+post_copyright:
+  enable: false
+footer:
+  owner:
+    since: 2026
+aside:
+  card_author:
+    button:
+      enable: false
+  card_announcement:
+    enable: false
+  card_recent_post:
+    enable: false
+  card_archives:
+    enable: false
+  card_webinfo:
+    enable: false
+  card_tags:
+    orderby: name
+search:
+  use: local_search
+  placeholder: 输入标题或关键词
+share:
+  use: false
+lightbox: false
+busuanzi:
+  site_uv: false
+  site_pv: false
+  page_pv: false
+theme_color:
+  enable: true
+  main: "#396582"
+  paginator: "#396582"
+  button_hover: "#b25b4c"
+  text_selection: "#d6e7f0"
+  link_color: "#2c7095"
+  meta_theme_color_light: "#223c61"
+CDN:
+  option:
+    fontawesome: /icons/css/all.min.css
